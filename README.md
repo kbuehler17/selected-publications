@@ -15,18 +15,18 @@ This bibliography follows the order and dates of the Publications section on my 
   Barron's · Aug 31, 2026. Guest commentary.
 
 - [Rogo's Kevin Buehler: AI Could Reshape Wall Street's Pyramid](https://www.newsweek.com/kevin-buehler-rogo-ai-finance-wall-street-pyramid-webinar-12104098)  
-  Newsweek · Jun 23, 2026. By Adam Mills; quoted in this recap of the June 18 AI Impact Forum webinar.
+  Newsweek · Jun 23, 2026. By [Adam Mills](https://www.linkedin.com/in/admillios); quoted in this recap of the June 18 AI Impact Forum webinar.
 
 - [AI in Finance: From Individual Adoption to Enterprise Transformation](https://www.newsweek.com/videos/ai-in-finance-from-individual-adoption-to-enterprise-transformation)  
-  Newsweek AI Impact Forum · Jun 18, 2026. Webinar guest with Dr. Ranjit Tinaikar.
+  Newsweek AI Impact Forum · Jun 18, 2026. Webinar guest with [Dr. Ranjit Tinaikar](https://www.linkedin.com/in/ranjittinaikar).
 
 - [The Next Phase of AI Transformation in Finance](https://rogo.com/blog/the-next-phase-of-ai-transformation-in-finance)  
-  Rogo blog · May 4, 2026. By Gabe Stengel; quoted in the announcement of my appointment as Chief Innovation Officer.
+  Rogo blog · May 4, 2026. By [Gabe Stengel](https://www.linkedin.com/in/gabestengel); quoted in the announcement of my appointment as Chief Innovation Officer.
 
 <a name="20252023"></a>
 
 - [JPMorgan Chase’s Derek Waldron on building an AI-first bank culture](https://www.mckinsey.com/industries/financial-services/our-insights/jpmorgan-chases-derek-waldron-on-building-an-ai-first-bank-culture)  
-  McKinsey & Company · Oct 29, 2025. Interview participant with Derek Waldron, moderated by Matt Cooke.
+  McKinsey & Company · Oct 29, 2025. Interview participant with [Derek Waldron](https://www.linkedin.com/in/derek-waldron), moderated by [Matt Cooke](https://uk.linkedin.com/in/matthewcookeadvisory).
 
 - [Banking on gen AI in the credit business: The route to value creation](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/banking-on-gen-ai-in-the-credit-business-the-route-to-value-creation)  
   McKinsey & Company · Jul 8, 2025
