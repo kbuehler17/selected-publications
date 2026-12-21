@@ -97,8 +97,8 @@ This bibliography follows the order and dates of the Publications section on my 
 - *After the Reckoning: The Future of Capital Markets and Investment Banking*  
   McKinsey & Company · Dec 1, 2012. LinkedIn lists this with other authors; no original publisher link found.
 
-- [A Board perspective on Enterprise Risk Management](https://www.mckinsey.com/~/media/mckinsey/dotcom/client_service/risk/working%20papers/18_a_board_perspective_on_enterprise_risk_management.pdf)  
-  McKinsey Working Papers on Risk · Feb 1, 2010. Working paper no. 18.
+- [A Board Perspective on Enterprise Risk Management](https://www.mckinsey.com/~/media/mckinsey/dotcom/client_service/risk/working%20papers/18_a_board_perspective_on_enterprise_risk_management.pdf)  
+  McKinsey Working Papers on Risk · February 2010. Working paper no. 18.
 
 - [Capital ratios and financial distress: lessons from the crisis](https://www.mckinsey.com/~/media/mckinsey/dotcom/client_service/risk/working%20papers/15_capital_ratios_and_financial_distress.pdf)  
   McKinsey Working Papers on Risk · Dec 1, 2009. Working paper no. 15.
