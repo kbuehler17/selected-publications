@@ -9,9 +9,7 @@ This bibliography follows the order and dates of the Publications section on my 
 <a name="2026"></a>
 
 - [Even-cycle-intersecting families of permutations: the upper bound 2^(n-2) and exact values](https://doi.org/10.5281/zenodo.25393292)  
-  Zenodo · Dec 18, 2026
-
-[Math Research Index](https://github.com/kbuehler17/math-research-index)
+  Zenodo · Dec 18, 2026 · [Math Research Index](https://github.com/kbuehler17/math-research-index)
 
 - [The Missing Piece in the AI Productivity Puzzle](https://www.barrons.com/articles/the-missing-piece-in-the-ai-productivity-puzzle-cdb856a5)  
   Barron's · Aug 31, 2026. Guest commentary.
