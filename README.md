@@ -47,7 +47,7 @@ This bibliography follows the order and dates of the Publications section on my 
   McKinsey & Company · Apr 20, 2023
 
 - *The Cliff Clavin Effect: ChatGPT, Bard, And The Limits Of Generative AI*  
-  Forbes · Feb 13, 2023. By Robert Zafft; quoted, not an author. Original publisher link not verified.
+  Forbes · Feb 13, 2023. By [Robert Zafft](https://www.linkedin.com/in/robertzafft); quoted, not an author. Original publisher link not verified.
 
 - [Mountains to climb](https://www.linkedin.com/pulse/mountains-climb-kevin-buehler)  
   LinkedIn · Jan 2, 2023
