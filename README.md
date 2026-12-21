@@ -17,6 +17,9 @@ This bibliography follows the order and dates of the Publications section on my 
 - [AI in Finance: From Individual Adoption to Enterprise Transformation](https://www.newsweek.com/videos/ai-in-finance-from-individual-adoption-to-enterprise-transformation)  
   Newsweek AI Impact Forum · Jun 18, 2026. Webinar guest with Dr. Ranjit Tinaikar.
 
+- [The Next Phase of AI Transformation in Finance](https://rogo.com/blog/the-next-phase-of-ai-transformation-in-finance)  
+  Rogo blog · May 4, 2026. By Gabe Stengel; quoted in the announcement of my appointment as Chief Innovation Officer.
+
 <a name="20252023"></a>
 
 - [JPMorgan Chase’s Derek Waldron on building an AI-first bank culture](https://www.mckinsey.com/industries/financial-services/our-insights/jpmorgan-chases-derek-waldron-on-building-an-ai-first-bank-culture)  
