@@ -26,7 +26,7 @@ This bibliography follows the order and dates of the Publications section on my 
 <a name="20252023"></a>
 
 - [JPMorgan Chase’s Derek Waldron on building an AI-first bank culture](https://www.mckinsey.com/industries/financial-services/our-insights/jpmorgan-chases-derek-waldron-on-building-an-ai-first-bank-culture)  
-  McKinsey & Company · Oct 29, 2025. Interview participant with [Derek Waldron](https://www.linkedin.com/in/derek-waldron), moderated by [Matt Cooke](https://uk.linkedin.com/in/matthewcookeadvisory).
+  McKinsey & Company · Oct 29, 2025. Interview participant with [Derek Waldron](https://www.linkedin.com/in/derek-waldron), Chief Analytics Officer at [JPMorgan Chase](https://www.jpmorganchase.com/), moderated by [Matt Cooke](https://uk.linkedin.com/in/matthewcookeadvisory).
 
 - [Banking on gen AI in the credit business: The route to value creation](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/banking-on-gen-ai-in-the-credit-business-the-route-to-value-creation)  
   McKinsey & Company · Jul 8, 2025
