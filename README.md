@@ -11,7 +11,16 @@ This bibliography follows the order and dates of the Publications section on my 
 - [Even-cycle-intersecting families of permutations: the upper bound 2^(n-2) and exact values](https://doi.org/10.5281/zenodo.25393292)  
   Zenodo · Dec 18, 2026
 
+- [The Missing Piece in the AI Productivity Puzzle](https://www.barrons.com/articles/the-missing-piece-in-the-ai-productivity-puzzle-cdb856a5)  
+  Barron's · Aug 31, 2026. Guest commentary.
+
+- [AI in Finance: From Individual Adoption to Enterprise Transformation](https://www.newsweek.com/videos/ai-in-finance-from-individual-adoption-to-enterprise-transformation)  
+  Newsweek AI Impact Forum · Jun 18, 2026. Webinar guest with Dr. Ranjit Tinaikar.
+
 <a name="20252023"></a>
+
+- [JPMorgan Chase’s Derek Waldron on building an AI-first bank culture](https://www.mckinsey.com/industries/financial-services/our-insights/jpmorgan-chases-derek-waldron-on-building-an-ai-first-bank-culture)  
+  McKinsey & Company · Oct 29, 2025. Interview participant with Derek Waldron, moderated by Matt Cooke.
 
 - [Banking on gen AI in the credit business: The route to value creation](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/banking-on-gen-ai-in-the-credit-business-the-route-to-value-creation)  
   McKinsey & Company · Jul 8, 2025
