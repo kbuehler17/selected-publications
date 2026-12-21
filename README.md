@@ -46,8 +46,8 @@ This bibliography follows the order and dates of the Publications section on my 
 - [Delivering impact from US green bank financing](https://www.mckinsey.com/capabilities/sustainability/our-insights/delivering-impact-from-us-green-bank-financing)  
   McKinsey & Company · Apr 20, 2023
 
-- *The Cliff Clavin Effect: ChatGPT, Bard, And The Limits Of Generative AI*  
-  Forbes · Feb 13, 2023. By [Robert Zafft](https://www.linkedin.com/in/robertzafft); quoted, not an author. Original publisher link not verified.
+- [The Cliff Clavin Effect: ChatGPT, Bard, And The Limits Of Generative AI](https://www.forbes.com/sites/robertzafft/2023/02/13/the-cliff-clavin-effect-why-ai-chatbots-like-chatgpt-bard-ernie-might-kill-us-all/?sh=5fe74d046302)  
+  Forbes · Feb 13, 2023. By [Robert Zafft](https://www.linkedin.com/in/robertzafft); quoted, not an author.
 
 - [Mountains to climb](https://www.linkedin.com/pulse/mountains-climb-kevin-buehler)  
   LinkedIn · Jan 2, 2023
