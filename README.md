@@ -14,6 +14,9 @@ This bibliography follows the order and dates of the Publications section on my 
 - [The Missing Piece in the AI Productivity Puzzle](https://www.barrons.com/articles/the-missing-piece-in-the-ai-productivity-puzzle-cdb856a5)  
   Barron's · Aug 31, 2026. Guest commentary.
 
+- [Rogo's Kevin Buehler: AI Could Reshape Wall Street's Pyramid](https://www.newsweek.com/kevin-buehler-rogo-ai-finance-wall-street-pyramid-webinar-12104098)  
+  Newsweek · Jun 23, 2026. By Adam Mills; quoted in this recap of the June 18 AI Impact Forum webinar.
+
 - [AI in Finance: From Individual Adoption to Enterprise Transformation](https://www.newsweek.com/videos/ai-in-finance-from-individual-adoption-to-enterprise-transformation)  
   Newsweek AI Impact Forum · Jun 18, 2026. Webinar guest with Dr. Ranjit Tinaikar.
 
