@@ -1,6 +1,6 @@
 # Selected Publications
 
-**Kevin Buehler**
+**Kevin Buehler** · [LinkedIn profile](https://www.linkedin.com/in/kevinbuehler) · [LinkedIn publications (sign-in required)](https://www.linkedin.com/in/kevinbuehler/details/publications)
 
 This bibliography follows the order and dates of the Publications section on my [LinkedIn profile](https://www.linkedin.com/in/kevinbuehler). Publisher pages may give different dates. Entries where I was quoted, conducted an interview, or contributed to an anthology are labeled.
 
