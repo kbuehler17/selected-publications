@@ -4,12 +4,14 @@
 
 This bibliography follows the order and dates of the Publications section on my [LinkedIn profile](https://www.linkedin.com/in/kevinbuehler). Publisher pages may give different dates. Entries where I was quoted, conducted an interview, or contributed to an anthology are labeled.
 
-## 2026
+## 2020-2026
+
+<a name="2026"></a>
 
 - [Even-cycle-intersecting families of permutations: the upper bound 2^(n-2) and exact values](https://doi.org/10.5281/zenodo.25393292)  
   Zenodo · Dec 18, 2026
 
-## 2025–2023
+<a name="20252023"></a>
 
 - [Banking on gen AI in the credit business: The route to value creation](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/banking-on-gen-ai-in-the-credit-business-the-route-to-value-creation)  
   McKinsey & Company · Jul 8, 2025
@@ -35,7 +37,7 @@ This bibliography follows the order and dates of the Publications section on my 
 - [Mountains to climb](https://www.linkedin.com/pulse/mountains-climb-kevin-buehler)  
   LinkedIn · Jan 2, 2023
 
-## 2022–2020
+<a name="20222020"></a>
 
 - [War in Ukraine: Twelve disruptions changing the world](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/war-in-ukraine-twelve-disruptions-changing-the-world)  
   McKinsey & Company · May 9, 2022
@@ -70,7 +72,9 @@ This bibliography follows the order and dates of the Publications section on my 
 - [Leadership in the time of coronavirus: COVID-19 response and implications for banks](https://www.mckinsey.com/industries/financial-services/our-insights/leadership-in-the-time-of-coronavirus-covid-19-response-and-implications-for-banks)  
   McKinsey & Company · Mar 1, 2020
 
-## 2019–2001
+## 2001-2019
+
+<a name="20192001"></a>
 
 - [Derisking Machine Learning and Artificial Intelligence](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/derisking-machine-learning-and-artificial-intelligence)  
   McKinsey & Company · Feb 1, 2019
