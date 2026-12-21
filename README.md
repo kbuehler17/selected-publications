@@ -32,7 +32,7 @@ This bibliography follows the order and dates of the Publications section on my 
   McKinsey & Company · Jul 8, 2025
 
 - [Data in the age of AI: A conversation with Mark Birkhead of JPMorganChase](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/data-in-the-age-of-ai-a-conversation-with-mark-birkhead-of-jpmorgan-chase)  
-  McKinsey & Company · Jun 5, 2025. Interviewer.
+  McKinsey & Company · Jun 5, 2025. Interview with [Mark Birkhead](https://www.linkedin.com/in/markbirkhead), Chief Data Officer at [JPMorgan Chase](https://www.jpmorganchase.com/)
 
 - [How financial institutions can improve their governance of gen AI](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/how-financial-institutions-can-improve-their-governance-of-gen-ai)  
   McKinsey & Company · Mar 27, 2025
